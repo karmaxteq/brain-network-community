@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# MATLAB
+*.mat
+*.mlx
+*.mldatx
+*.mlappinstall
+*.mlpkginstall
+*.prj
+*.p
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Project specific
+*.log
+*.csv
+*.png
+*.jpg
+*.gif
+*.svg
+*.pdf
+*.eps
+src-python/src/out/
+src-python/src/results/
